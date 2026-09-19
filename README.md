@@ -1,7 +1,7 @@
 # Hadrian Gabriel Pereira
 
 B.Sc. in Computer Science at Federal University of São Carlos (UFSCar) [2025 - 2030(expected)]<br>
-Currently working on side projects.<br>
+Always working on side projects.<br>
 
 ---
 
@@ -19,7 +19,7 @@ Currently working on side projects.<br>
 ---
 
 ## Currently Learning / Reading
-- Back-End Development using FastAPI and PostgreSQL
+- Back-End Development 
 - Rust 
 - Python
 - RISC-V Architecture
