@@ -30,7 +30,7 @@ Always working on side projects.<br>
 ---
 
 ## Currently Developing
-- **Embedded IoT Monitor:** ESP32-based WiFi scanner and environment alert system with LCD 16x2 and active buzzer integration.
+- **Embedded IoT Security Toolkit (Flipper Zero–inspired):** ESP32-based portable pentesting & network analysis device with WiFi scanning, environment monitoring, and other features built as a hands-on platform to study wireless protocols, embedded systems, and offensive security fundamentals.
 - **SECOMP UFSCar Web Platform (XIV Edition):** Full-Stack development featuring frontend refactor and UI/UX modernization using React, Next.js, TypeScript, and Tailwind CSS, alongside backend maintenance.
 
 **Location:** São Carlos, SP, Brazil <br>
