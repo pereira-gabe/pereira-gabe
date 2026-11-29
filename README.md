@@ -6,11 +6,11 @@ Experience developing full-stack web and mobile applications.
 ## Interests
 
 * Computer Architecture & Low-Level Programming (C / C++ / Assembly)
-* Embedded Systems & IoT (ESP32, Arduino, Raspberry Pi Pico)
+* Embedded Systems & IoT (ESP32, Raspberry Pi)
 * Operating Systems & Unix Internals
 * Reverse Engineering
 * Interpreters & Compilers
-* Python & Competitive Programming
+* Competitive Programming
 * Linux & Open Source Software
 * Full-Stack Development
 
