@@ -2,6 +2,7 @@
 
 B.Sc. in Computer Science at Federal University of São Carlos (UFSCar) [2025 - 2030(expected)]<br>
 Always working on side projects.<br>
+Some experience with fullstack development.<br>
 
 ---
 
