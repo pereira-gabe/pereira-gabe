@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=600&lines=Hadrian+Gabriel+Pereira;Low-Level+%26+Embedded+Systems;CS+Undergraduate+%40+UFSCar)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=600&lines=Hadrian+Gabriel+Pereira;CS+Undergraduate+%40+UFSCar)](https://git.io/typing-svg)
 
 B.Sc. in Computer Science at Federal University of São Carlos (UFSCar) [2025 – 2030 (expected)]  
 Focused on low-level systems, embedded development, and building practical software tools.  
