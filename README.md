@@ -1,22 +1,23 @@
-# ● ● ●                  gabs@ufscar: ~/profile
+# Hadrian Gabriel Pereira
 
-❯ cat about.txt
-B.Sc. in Computer Science at Federal University of São Carlos (UFSCar)
-[2025 – 2030 (expected)]
-Experience developing full-stack applications.
+**Computer Science undergraduate at the Federal University of São Carlos (UFSCar)**
 
-❯ cat interests.txt
-- Computer Architecture & Low-Level Programming (C / C++ / Assembly)
-- Embedded Systems & IoT (ESP32, Raspberry Pi)
-- Operating Systems & Unix Internals
+## About
+
+B.Sc. in Computer Science, UFSCar (2025 – 2030, expected).
+
+## Areas of Interest
+
+- Computer Architecture and Low-Level Programming (C, C++, Assembly)
+- Embedded Systems and IoT (ESP32, Raspberry Pi)
+- Operating Systems and Unix Internals
 - Reverse Engineering
-- Interpreters & Compilers
+- Interpreters and Compilers
 - Competitive Programming
-- Linux & Open Source Software
+- Linux and Open Source Software
 - Full-Stack Development
 
-❯ cat contact.yml
-Location: São Carlos, SP, Brazil
-Contact: hadriangabriel.trsp@gmail.com
+## Contact
 
-❯ █
+- **Location:** São Carlos, SP, Brazil
+- **Email:** [hadriangabriel.trsp@gmail.com](mailto:hadriangabriel.trsp@gmail.com)
