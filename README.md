@@ -1,7 +1,5 @@
 # Hadrian Gabriel Pereira
 
-## About
-
 B.Sc. in Computer Science, UFSCar (2025 – 2030, expected).
 
 ## Areas of Interest
