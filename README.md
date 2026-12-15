@@ -6,6 +6,7 @@ B.Sc. in Computer Science, UFSCar (2025 – 2030, expected).
 
 ## Areas of Interest
 
+- Full-Stack Development
 - Computer Architecture and Low-Level Programming (C, C++, Assembly)
 - Embedded Systems and IoT (ESP32, Raspberry Pi)
 - Operating Systems and Unix Internals
@@ -13,7 +14,6 @@ B.Sc. in Computer Science, UFSCar (2025 – 2030, expected).
 - Interpreters and Compilers
 - Competitive Programming
 - Linux and Open Source Software
-- Full-Stack Development
 
 ## Contact
 
