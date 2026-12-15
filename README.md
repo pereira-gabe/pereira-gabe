@@ -1,7 +1,5 @@
 # Hadrian Gabriel Pereira
 
-**Computer Science undergraduate at the Federal University of São Carlos (UFSCar)**
-
 ## About
 
 B.Sc. in Computer Science, UFSCar (2025 – 2030, expected).
