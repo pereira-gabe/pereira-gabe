@@ -1,7 +1,22 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&vCenter=true&width=600&lines=Hadrian+Gabriel+Pereira;Computer+Science+%40+UFSCar)](https://git.io/typing-svg)
+# ● ● ●                  gabs@ufscar: ~/profile
 
-![Terminal Profile](./profile-terminal.svg)
+❯ cat about.txt
+B.Sc. in Computer Science at Federal University of São Carlos (UFSCar)
+[2025 – 2030 (expected)]
+Experience developing full-stack applications.
 
-<br>
+❯ cat interests.txt
+- Computer Architecture & Low-Level Programming (C / C++ / Assembly)
+- Embedded Systems & IoT (ESP32, Raspberry Pi)
+- Operating Systems & Unix Internals
+- Reverse Engineering
+- Interpreters & Compilers
+- Competitive Programming
+- Linux & Open Source Software
+- Full-Stack Development
 
-![Snake animation](https://raw.githubusercontent.com/pereira-gabe/pereira-gabe/output/github-contribution-grid-snake-dark.svg)
+❯ cat contact.yml
+Location: São Carlos, SP, Brazil
+Contact: hadriangabriel.trsp@gmail.com
+
+❯ █
