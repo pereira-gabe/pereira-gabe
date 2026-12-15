@@ -17,3 +17,7 @@ B.Sc. in Computer Science, UFSCar (2025 – 2030, expected).
 
 - **Location:** São Carlos, SP, Brazil
 - **Email:** [hadriangabriel.trsp@gmail.com](mailto:hadriangabriel.trsp@gmail.com)
+
+<br>
+
+![Snake animation](https://raw.githubusercontent.com/pereira-gabe/pereira-gabe/output/github-contribution-grid-snake-dark.svg)
